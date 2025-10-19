@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">diary</string>
+    <string name="title">Tytuł</string>
+    <string name="content">Treść wpisu</string>
+    <string name="addNewEntry">Dodaj nowy wpis</string>
+    <string name="image">Obrazek: </string>
+    <string name="audio">Nagranie audio: </string>
+    <string name="latitude">Szer. geogr. </string>
+    <string name="longitude">Dł. geogr. </string>
+    <string name="location">Lokalizacja</string>
+    <string name="add_new_entry">Dodaj nowy wpis</string>
+    <string name="details">Szczegóły Wpisu</string>
+    <string name="back">wróć</string>
+    <string name="edit_entry">Edytuj wpis</string>
+</resources>
